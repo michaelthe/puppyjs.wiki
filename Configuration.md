@@ -67,7 +67,8 @@ puppy serve --port 9090
     
    Defines the window width when running tests. Default **1920**
 
-* **window-height (config file only)**    
+* **window-height (config file only)**   
+ 
    Defines the window height when running tests. Default **1080**
 
 * **viewport-width (config file only)**
