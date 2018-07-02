@@ -53,7 +53,26 @@ puppy serve --port 9090
 * **index-file**
     
    Define your own index.html as an entrypoint in the current working directory. Default **index.html**
+
+* **devtools**
     
+   Whether devtools should be open when running tests. Default **true**
+
+* **window-width**
+    
+   Defines the window width when running tests. Default **1920**
+
+* **window-height**
+    
+   Defines the window height when running tests. Default **1080**
+
+* **viewport-width**
+    
+   Defines the viewport width when running tests. This is the width inside the browser page. Beware that if devtools are enabled, you need to compensate for the width lost. From our tests the devtools default width is about 580px. Default **1920**
+
+* **viewport-height**
+    
+   Defines the window height when running tests. This is the height inside the browser page. Default **1080**
 
 #### Using Puppy config file `puppy.config.js`
 
@@ -77,6 +96,12 @@ module.exports = {
     wsUrl: '/ws',
     indexFile: 'index.html',
     staticDir: path.resolve(process.cwd(), 'dist')
+
+    devtools: true,
+    windowWidth: 1920,
+    windowHeight: 1080,
+    viewportWidth: 1300,
+    viewportHeight: 1080
 }
 
 ```
