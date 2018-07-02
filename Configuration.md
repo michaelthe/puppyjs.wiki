@@ -54,6 +54,11 @@ puppy serve --port 9090
     
    Define your own index.html as an entrypoint in the current working directory. Default **index.html**
 
+* **extPrefix**
+    
+   Define the extension prefix for the test suites you wish to run. Default **pup**
+
+
 * **devtools**
     
    Whether devtools should be open when running tests. Default **true**
