@@ -57,6 +57,7 @@ puppy serve --port 9090
 * **ext-prefix**
     
    Define the extension prefix for the test suites you wish to run. Default **pup**
+
    For example: `puppy test --ext-prefix e2e`
 
 
