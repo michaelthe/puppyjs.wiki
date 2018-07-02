@@ -51,7 +51,7 @@ describe('test', () => {
       await puppy.register({
          path: '/api/users',
          status?: 404,
-         data?: 'No users found',
+         body?: 'No users found',
          headers?: {},
          method: 'POST'
       })
@@ -69,7 +69,7 @@ describe('test', () => {
 **Note** all parameters with `?` are optional above. Defaults are the following:
 
 ```
-    data: 'ok',
+    body: 'ok',
     status: 200,
     headers: {}
 ```
