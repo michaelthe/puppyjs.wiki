@@ -1,8 +1,6 @@
 ### The Puppy configuration options
 
-#### Using command-line arguments
-
-You can fine-tune Puppy by passing arguments to `puppy serve` and `puppy test`
+You can fine-tune Puppy by passing arguments to `puppy serve` and `puppy test`. Below you can find all the options. Beware which arguments cannot be passed in command line.
 
 Example: 
 
@@ -10,7 +8,7 @@ Example:
 puppy serve --port 9090
 ```
 
-* **port**
+* **port**  
     
     This sets the port for all servers (Websocket, API, Static files)
 
@@ -54,7 +52,7 @@ puppy serve --port 9090
     
    Define your own index.html as an entrypoint in the current working directory. Default **index.html**
 
-* **ext-prefix**
+* **ext-prefix**#### Using command-line arguments
     
    Define the extension prefix for the test suites you wish to run. Default **pup**
 
@@ -65,19 +63,18 @@ puppy serve --port 9090
     
    Whether devtools should be open when running tests. Default **true**
 
-* **window-width**
+* **window-width (config file only)**
     
    Defines the window width when running tests. Default **1920**
 
-* **window-height**
-    
+* **window-height (config file only)**    
    Defines the window height when running tests. Default **1080**
 
-* **viewport-width**
+* **viewport-width (config file only)**
     
    Defines the viewport width when running tests. This is the width inside the browser page. Beware that if devtools are enabled, you need to compensate for the width lost. From our tests the devtools default width is about 580px. Default **1920**
 
-* **viewport-height**
+* **viewport-height (config file only)**
     
    Defines the window height when running tests. This is the height inside the browser page. Default **1080**
 
