@@ -24,7 +24,7 @@ const users = [
   {name: 'John Doe', email: 'john@gmail.com', age: 35}
 ]
 
-module.exports = [
+module.exports = {
   notification: {
     delay: 1000,
     interval: 1000,
@@ -39,5 +39,5 @@ module.exports = [
     },
     interval: 3000
   }
-]
+}
 ```
