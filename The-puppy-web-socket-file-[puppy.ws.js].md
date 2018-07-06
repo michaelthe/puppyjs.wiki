@@ -16,7 +16,7 @@ API
       * label: String **optional**
       * delay: Number **optional**
       * interval: Number **optional**
-      * messages: \<Object | function>[] | Object | Function
+      * message: any
 
 ```javascript
 const users = [
