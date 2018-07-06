@@ -28,7 +28,7 @@ module.exports = [
   {
     delay: 1000,
     interval: 1000,
-    messages: [
+    message: [
       users,
       {seen: false, createdAt: Date.now(), text: 'I am a notification'}
     ]
