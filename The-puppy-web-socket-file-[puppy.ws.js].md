@@ -25,16 +25,15 @@ const users = [
 ]
 
 module.exports = [
-  {
+  notification: {
     delay: 1000,
     interval: 1000,
     message: [
-      users,
       {seen: false, createdAt: Date.now(), text: 'I am a notification'}
     ]
   },
-  {
-    messages: async () => {
+  randomNumber: {
+    message: async () => {
       const items = [12,3,52,23]
       return items[Math.floor(Math.random()*items.length)]
     },
